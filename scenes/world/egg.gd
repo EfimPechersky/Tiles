@@ -20,3 +20,4 @@ func _on_area_2d_body_shape_exited(body_rid: RID, body: Node2D, body_shape_index
 func _process(delta: float) -> void:
 	if Input.is_action_pressed("Interact") and entered:
 		GameWorld.egg_found=true
+		queue_free()
